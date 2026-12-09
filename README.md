@@ -1,14 +1,42 @@
-<p align="center"><img src="assets/banner.webp" alt="Handbook Anything — an illustrated open book with a revision mind map" width="100%"></p>
+<p align="center">
+  <img src="assets/banner.webp" alt="Handbook Anything — an illustrated open book with a revision mind map" width="100%">
+</p>
 
-# Handbook Anything
+<h1 align="center">handbook-anything</h1>
 
-**Anything you learn. One beautiful handbook.**
+<p align="center">
+  <strong>Anything you learn. One beautiful handbook.</strong>
+</p>
 
-![License](https://img.shields.io/badge/license-MIT-blue) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-open%20format-green)
+<p align="center">
+  <strong>Transform lectures, podcasts, screenshots, documents and scattered notes into beautifully illustrated, navigable, print-ready personal handbooks — with concept maps, worked examples and searchable PDF output.</strong>
+</p>
 
-Turn lectures, podcasts, screenshots, documents and scattered notes into illustrated, navigable, print-ready personal handbooks.
+<p align="center">
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.0-7C3AED?style=for-the-badge" alt="Version 0.1.0"></a>
+  <a href="https://agentskills.io/"><img src="https://img.shields.io/badge/Agent_Skills-Open_Standard-7C3AED?style=for-the-badge" alt="Agent Skills open standard"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0284C7?style=for-the-badge" alt="MIT license"></a>
+</p>
 
-**Learn → Organize → Visualize → Publish**
+<p align="center">
+  <img src="https://img.shields.io/badge/Notes_%E2%80%A2_Documents_%E2%80%A2_Screenshots-Input-0D9488?style=for-the-badge" alt="Learning material inputs">
+  <img src="https://img.shields.io/badge/PDF_%E2%80%A2_Mind_Maps-Output-16A34A?style=for-the-badge" alt="Handbook PDF and mind map output">
+  <img src="https://img.shields.io/badge/Instruction_Driven-No_Custom_Scripts-475569?style=for-the-badge" alt="No custom scripts required">
+</p>
+
+<p align="center">
+  <a href="#what-you-get">Features</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#use">Usage</a> ·
+  <a href="#sample-handbooks">Sample PDFs</a> ·
+  <a href="docs/install.md">Documentation</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center"><strong>Learn → Organize → Visualize → Publish</strong></p>
+
+---
 
 ## What you get
 
