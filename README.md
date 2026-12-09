@@ -50,6 +50,16 @@
 
 ## Install
 
+### Install in ChatGPT Skills (recommended for eligible accounts)
+
+1. **[Download Skill ZIP](https://proindra.github.io/handbook-anything/handbook-anything.zip)** ([GitHub copy](docs/handbook-anything.zip)).
+2. Open ChatGPT → Plugins → Skills → Add → Upload from your computer.
+3. Select the downloaded `handbook-anything.zip` as-is; do not extract it. Review the skill and complete installation after ChatGPT's scan.
+
+Skill installation depends on account and workspace eligibility.
+
+### Install via CLI
+
 For hosts supported by the skills CLI, try:
 
 ```sh
@@ -105,7 +115,8 @@ handbook-anything/
 │   └── DBMS_Handbook.pdf
 ├── docs/
 │   ├── install.md
-│   └── index.html
+│   ├── index.html
+│   └── handbook-anything.zip
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.md
