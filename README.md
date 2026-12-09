@@ -62,7 +62,15 @@ Or clone the repository into your host's documented skills directory:
 git clone https://github.com/proindra/handbook-anything.git
 ```
 
-Import the folder containing SKILL.md if your host supports folder-based skills. Otherwise, attach SKILL.md as instructions in your chat. See [installation notes](docs/install.md).
+Import the folder containing `SKILL.md` if your host supports folder-based skills.
+
+### Use directly in ChatGPT or another AI assistant (no CLI required)
+
+1. Download [SKILL.md](https://raw.githubusercontent.com/proindra/handbook-anything/main/SKILL.md).
+2. Attach the file to your AI conversation as instructions.
+3. Ask: **"Use Handbook Anything to turn my learning material into a complete illustrated PDF handbook."**
+
+Alternatively, clone the repository or import the skill folder into a compatible assistant. PDF creation and image generation depend on your host's capabilities. See [installation notes](docs/install.md).
 
 ## Use
 
