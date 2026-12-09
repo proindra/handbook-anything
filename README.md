@@ -45,12 +45,15 @@ Other inputs: meeting notes, research summaries, podcast screenshots, exam revis
 ```text
 handbook-anything/
 ├── SKILL.md
+├── agents/
+│   └── openai.yaml
 ├── scripts/
 │   └── validate_skill.py
 ├── references/
 │   └── quality-checklist.md
 ├── assets/
-│   └── handbook-outline.md
+│   ├── handbook-outline.md
+│   └── handbook-icon.svg
 ├── examples/
 │   └── sample-notes.md
 ├── docs/
