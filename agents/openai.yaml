@@ -1,0 +1,7 @@
+interface:
+  display_name: "Handbook Anything"
+  short_description: "Turn learning material into illustrated handbooks"
+  default_prompt: "Use $handbook-anything to transform my learning material into a beautifully illustrated, navigable handbook."
+  brand_color: "#6366F1"
+  icon_small: "./assets/handbook-icon.svg"
+  icon_large: "./assets/handbook-icon.svg"
