@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://github.com/proindra/handbook-anything/releases/latest"><img src="https://img.shields.io/github/v/release/proindra/handbook-anything?style=for-the-badge&color=7C3AED" alt="Latest release"></a>
   <a href="https://agentskills.io/"><img src="https://img.shields.io/badge/Agent_Skills-Open_Standard-7C3AED?style=for-the-badge" alt="Agent Skills open standard"></a>
+  <a href="https://skills.sh/proindra/handbook-anything"><img src="https://skills.sh/b/proindra/handbook-anything" alt="Skills.sh installs"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0284C7?style=for-the-badge" alt="MIT license"></a>
 </p>
 
