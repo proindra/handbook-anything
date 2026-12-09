@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Handbook Anything — an illustrated open book with a revision mind map" width="100%">
+  <img src="assets/banner.webp" alt="Handbook Anything — illustrated PDF handbook cover, contents page and revision mind map" width="100%">
 </p>
 
 <h1 align="center">handbook-anything</h1>
