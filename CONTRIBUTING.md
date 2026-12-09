@@ -1,9 +1,9 @@
 # Contributing
 
-Fork the repository, clone your fork, and create a focused branch. Open an issue for substantial changes. Improve instructions, templates, quality checks or original examples; preserve the existing handbook workflow.
+Fork the repository, clone your fork, and create a focused branch. Open an issue for substantial changes. Improve instructions, documentation or handbook quality; preserve the existing handbook workflow.
 
 Before opening a pull request:
-- Run `python3 scripts/validate_skill.py`.
+- Review `SKILL.md` and check that all referenced files exist.
 - For behavior changes, include an anonymized input, expected output and observed result.
 - Check links, page layout and conceptual accuracy if modifying design guidance.
 - Do not upload private or copyrighted source material.

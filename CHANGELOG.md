@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Simplified the package by removing redundant scripts, references, templates and sample notes.
+- Retained installation documentation, OpenAI interface metadata and community files.
+
 ## 0.1.0 — 2026-12-09
 
 - Initial public instruction-driven handbook skill.

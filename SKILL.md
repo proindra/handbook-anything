@@ -51,9 +51,3 @@ Finish the content before designing the covers and overall map, so visual motifs
 - Prefer a real PDF with searchable/selectable text, embedded images, and working navigation rather than just chat text. Follow applicable PDF/file-saving instructions.
 - Render pages and visually inspect covers, index, mind map, footers, all illustrations and dense content. Verify page orientation/size, printed numbering, links and bookmarks, absence of clipped text and unwanted padding, and that only formulas have added highlights.
 - For revisions, preserve all unrelated content, covers, links and design decisions. Deliver a new review copy unless asked to replace the original. Offer the PDF and, when helpful, a preview of the changed page.
-
-## Optional companion resources
-- [Handbook planning template](assets/handbook-outline.md): use to organize source material before layout.
-- [Quality checklist](references/quality-checklist.md): apply before delivery.
-- [Worked example](examples/sample-notes.md): illustrates the expected transformation.
-- Run `python3 scripts/validate_skill.py` from the repository root to check the package structure when maintaining this skill.

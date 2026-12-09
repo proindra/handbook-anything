@@ -47,15 +47,8 @@ handbook-anything/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
-├── scripts/
-│   └── validate_skill.py
-├── references/
-│   └── quality-checklist.md
 ├── assets/
-│   ├── handbook-outline.md
 │   └── handbook-icon.svg
-├── examples/
-│   └── sample-notes.md
 ├── docs/
 │   └── install.md
 ├── .github/
@@ -77,11 +70,7 @@ This is an instruction-driven skill, not a standalone PDF engine. PDF rendering,
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Run the optional Python 3 package check:
-
-```sh
-python3 scripts/validate_skill.py
-```
+See [CONTRIBUTING.md](CONTRIBUTING.md). The skill is self-contained in `SKILL.md`; no scripts or additional templates are required.
 
 ## License
 
