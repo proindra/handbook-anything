@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.0-7C3AED?style=for-the-badge" alt="Version 0.1.0"></a>
+  <a href="https://github.com/proindra/handbook-anything/releases/latest"><img src="https://img.shields.io/github/v/release/proindra/handbook-anything?style=for-the-badge&color=7C3AED" alt="Latest release"></a>
   <a href="https://agentskills.io/"><img src="https://img.shields.io/badge/Agent_Skills-Open_Standard-7C3AED?style=for-the-badge" alt="Agent Skills open standard"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0284C7?style=for-the-badge" alt="MIT license"></a>
 </p>
@@ -25,6 +25,8 @@
 </p>
 
 <p align="center">
+  <a href="https://proindra.github.io/handbook-anything/">Website</a> ·
+  <a href="https://github.com/proindra/handbook-anything/releases">Releases</a> ·
   <a href="#what-you-get">Features</a> ·
   <a href="#install">Install</a> ·
   <a href="#use">Usage</a> ·
@@ -95,7 +97,8 @@ handbook-anything/
 │   ├── database-fundamentals.pdf
 │   └── probability-fundamentals.pdf
 ├── docs/
-│   └── install.md
+│   ├── install.md
+│   └── index.html
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.md
