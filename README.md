@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.webp" alt="Handbook Anything — an illustrated open book with a revision mind map" width="100%"></p>
+
 # Handbook Anything
 
 **Anything you learn. One beautiful handbook.**
@@ -40,6 +42,17 @@ Ask your assistant:
 
 Other inputs: meeting notes, research summaries, podcast screenshots, exam revision notes and personal study material.
 
+## Sample handbooks
+
+Explore two original, compact examples of the output style. Both are A4 PDFs with selectable text, clickable contents, concept maps, bookmarks and matched covers.
+
+| Sample | Topics | Pages |
+| --- | --- | --- |
+| [Database Fundamentals](examples/database-fundamentals.pdf) | Relational models, normalization, ACID | 8 |
+| [Probability Fundamentals](examples/probability-fundamentals.pdf) | Event rules, conditional probability, Bayes rule | 7 |
+
+These public examples are illustrative outputs, not runtime dependencies. No private notes or third-party course material are included.
+
 ## Structure
 
 ```text
@@ -48,7 +61,11 @@ handbook-anything/
 ├── agents/
 │   └── openai.yaml
 ├── assets/
-│   └── handbook-icon.svg
+│   ├── handbook-icon.svg
+│   └── banner.webp
+├── examples/
+│   ├── database-fundamentals.pdf
+│   └── probability-fundamentals.pdf
 ├── docs/
 │   └── install.md
 ├── .github/
