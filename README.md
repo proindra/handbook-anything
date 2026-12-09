@@ -74,14 +74,14 @@ Other inputs: meeting notes, research summaries, podcast screenshots, exam revis
 
 ## Sample handbooks
 
-Explore two original, compact examples of the output style. Both are A4 PDFs with selectable text, clickable contents, concept maps, bookmarks and matched covers.
+Explore two examples of the output style. Both are A4 PDFs with selectable text, clickable contents, concept maps, bookmarks and matched covers.
 
 | Sample | Topics | Pages |
 | --- | --- | --- |
-| [Database Fundamentals](examples/database-fundamentals.pdf) | Relational models, normalization, ACID | 8 |
+| [DBMS Handbook](examples/DBMS_Handbook.pdf) | Database foundations, ER modeling, SQL, exam practice and revision | 36 |
 | [Probability Fundamentals](examples/probability-fundamentals.pdf) | Event rules, conditional probability, Bayes rule | 7 |
 
-These public examples are illustrative outputs, not runtime dependencies. No private notes or third-party course material are included.
+These public examples are illustrative outputs, not runtime dependencies. The DBMS handbook is provided by the project author as a public sample.
 
 ## Structure
 
@@ -92,9 +92,10 @@ handbook-anything/
 │   └── openai.yaml
 ├── assets/
 │   ├── handbook-icon.svg
-│   └── banner.webp
+│   ├── banner.webp
+│   └── dbms-cover.webp
 ├── examples/
-│   ├── database-fundamentals.pdf
+│   ├── DBMS_Handbook.pdf
 │   └── probability-fundamentals.pdf
 ├── docs/
 │   ├── install.md
