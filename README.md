@@ -52,7 +52,7 @@
 
 ### Install in ChatGPT Skills (recommended for eligible accounts)
 
-1. **[Download Skill ZIP](https://proindra.github.io/handbook-anything/handbook-anything.zip)** ([GitHub copy](docs/handbook-anything.zip)).
+1. **[Download for ChatGPT](https://proindra.github.io/handbook-anything/handbook-anything.zip)** ([GitHub copy](docs/handbook-anything.zip)).
 2. Open ChatGPT → Plugins → Skills → Add → Upload from your computer.
 3. Select the downloaded `handbook-anything.zip` as-is; do not extract it. Review the skill and complete installation after ChatGPT's scan.
 
@@ -74,11 +74,15 @@ git clone https://github.com/proindra/handbook-anything.git
 
 Import the folder containing `SKILL.md` if your host supports folder-based skills.
 
-### Use directly in ChatGPT or another AI assistant (no CLI required)
+### Use without installing a skill (no CLI required)
+
+If ChatGPT Skills is unavailable on your account, or you use another AI assistant:
 
 1. Download [SKILL.md](https://raw.githubusercontent.com/proindra/handbook-anything/main/SKILL.md).
-2. Attach the file to your AI conversation as instructions.
+2. Attach the file to your AI conversation as instructions (not through the Skills installer).
 3. Ask: **"Use Handbook Anything to turn my learning material into a complete illustrated PDF handbook."**
+
+For direct installation in ChatGPT Skills, use the [Download for ChatGPT](https://proindra.github.io/handbook-anything/handbook-anything.zip) ZIP instead. Do not extract it or upload the entire repository ZIP.
 
 Alternatively, clone the repository or import the skill folder into a compatible assistant. PDF creation and image generation depend on your host's capabilities. See [installation notes](docs/install.md).
 
