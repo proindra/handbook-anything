@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Retained the full DBMS Handbook as the sole featured sample.
+
 - Replaced the compact database sample with the full 36-page DBMS Handbook and updated the sample gallery.
 
 - Added an original illustrated README banner and two downloadable sample handbooks.

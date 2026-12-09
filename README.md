@@ -74,14 +74,13 @@ Other inputs: meeting notes, research summaries, podcast screenshots, exam revis
 
 ## Sample handbooks
 
-Explore two examples of the output style. Both are A4 PDFs with selectable text, clickable contents, concept maps, bookmarks and matched covers.
+Explore the DBMS Handbook as a sample of the output style. It is an A4 PDF with selectable text, clickable contents, concept maps, bookmarks and matched covers.
 
 | Sample | Topics | Pages |
 | --- | --- | --- |
 | [DBMS Handbook](examples/DBMS_Handbook.pdf) | Database foundations, ER modeling, SQL, exam practice and revision | 36 |
-| [Probability Fundamentals](examples/probability-fundamentals.pdf) | Event rules, conditional probability, Bayes rule | 7 |
 
-These public examples are illustrative outputs, not runtime dependencies. The DBMS handbook is provided by the project author as a public sample.
+This public sample is an illustrative output, not a runtime dependency.
 
 ## Structure
 
@@ -95,8 +94,7 @@ handbook-anything/
 │   ├── banner.webp
 │   └── dbms-cover.webp
 ├── examples/
-│   ├── DBMS_Handbook.pdf
-│   └── probability-fundamentals.pdf
+│   └── DBMS_Handbook.pdf
 ├── docs/
 │   ├── install.md
 │   └── index.html
