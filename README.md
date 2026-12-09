@@ -2,50 +2,84 @@
 
 **Anything you learn. One beautiful handbook.**
 
-Learn · Organize · Visualize · Publish
+![License](https://img.shields.io/badge/license-MIT-blue) ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-open%20format-green)
 
-Handbook Anything is a reusable AI agent skill that transforms lectures, podcasts, screenshots, documents, conversations and scattered notes into organized, illustrated, print-ready personal handbooks.
+Turn lectures, podcasts, screenshots, documents and scattered notes into illustrated, navigable, print-ready personal handbooks.
 
-## Features
+**Learn → Organize → Visualize → Publish**
 
-- Collect notes and screenshots incrementally.
-- Organize material into clear, numbered textbook-style topics.
-- Create illustrated front and back covers.
-- Build navigable contents pages and conceptual revision mind maps.
-- Include formulas, diagrams, examples, glossaries and references.
-- Produce A4 portrait PDFs with searchable text, clickable navigation and bookmarks when supported by the AI environment.
-- Perform visual quality checks before delivery.
+## What you get
 
-## How to use
+- Original illustrated covers and consistent A4 layout
+- Clickable contents, bookmarks and return navigation
+- Conceptual revision mind maps, not duplicated contents pages
+- Organized notes, formulas, diagrams, examples and glossaries
+- Visual quality checks and searchable PDF output where supported
 
-1. Download [SKILL.md](SKILL.md), or clone this repository:
+## Install
 
-   ```bash
-   git clone https://github.com/proindra/handbook-anything.git
-   ```
+For hosts supported by the skills CLI, try:
 
-2. In an AI assistant that supports agent skills, install the skill using that assistant's skill import mechanism. For assistants without skill installation, attach the Markdown file or paste its instructions into a conversation.
-3. Provide your learning material and ask the assistant to follow Handbook Anything.
+```sh
+npx skills add proindra/handbook-anything
+```
 
-### Example prompts
+Or clone the repository into your host's documented skills directory:
 
-- "Turn these lecture slides and my notes into a complete handbook."
-- "I'll send podcast screenshots one by one. Wait until I say done, then create a handbook."
-- "Create an exam revision handbook with a concept-based mind map."
+```sh
+git clone https://github.com/proindra/handbook-anything.git
+```
 
-## Requirements
+Import the folder containing SKILL.md if your host supports folder-based skills. Otherwise, attach SKILL.md as instructions in your chat. See [installation notes](docs/install.md).
 
-This repository contains the skill instructions, not a standalone PDF application. The host assistant needs access to suitable document-generation, image-generation and rendering capabilities for the corresponding features. Exact output quality and installation steps depend on the host.
+## Use
 
-## Repository structure
+Ask your assistant:
 
-- `SKILL.md` — complete reusable skill instructions.
-- `README.md` — overview and usage guide.
+> Turn my lecture notes into a complete handbook. Wait until I say done, then organize everything and create an illustrated PDF with a conceptual revision map.
 
-## Author
+Other inputs: meeting notes, research summaries, podcast screenshots, exam revision notes and personal study material.
 
-Created by [proindra](https://github.com/proindra).
+## Structure
 
-## Licensing
+```text
+handbook-anything/
+├── SKILL.md
+├── scripts/
+│   └── validate_skill.py
+├── references/
+│   └── quality-checklist.md
+├── assets/
+│   └── handbook-outline.md
+├── examples/
+│   └── sample-notes.md
+├── docs/
+│   └── install.md
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   └── pull_request_template.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── LICENSE
+└── README.md
+```
 
-No license has been specified yet. See the repository owner for redistribution or modification permissions.
+## Requirements and limitations
+
+This is an instruction-driven skill, not a standalone PDF engine. PDF rendering, images, file access and interactive navigation depend on the host. Installation commands are not tested on every host. Use source material you have permission to process; do not commit private notes or copyrighted source collections.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Run the optional Python 3 package check:
+
+```sh
+python3 scripts/validate_skill.py
+```
+
+## License
+
+[MIT](LICENSE) © 2026 [proindra](https://github.com/proindra).

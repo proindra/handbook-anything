@@ -1,0 +1,12 @@
+# Contributing
+
+Fork the repository, clone your fork, and create a focused branch. Open an issue for substantial changes. Improve instructions, templates, quality checks or original examples; preserve the existing handbook workflow.
+
+Before opening a pull request:
+- Run `python3 scripts/validate_skill.py`.
+- For behavior changes, include an anonymized input, expected output and observed result.
+- Check links, page layout and conceptual accuracy if modifying design guidance.
+- Do not upload private or copyrighted source material.
+- Explain the change and its limitations in the PR.
+
+Use concise commit messages (for example, `docs: clarify PDF navigation`). Contributions are licensed under MIT.
