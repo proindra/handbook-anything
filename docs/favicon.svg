@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+<title>Handbook Anything</title>
+<rect width="96" height="96" rx="21" fill="#15213d"/>
+<path d="M25 15h32l16 16v48H25a6 6 0 0 1-6-6V21a6 6 0 0 1 6-6Z" fill="#fff8e9"/>
+<path d="M57 15v16h16Z" fill="#e5b759"/>
+<path d="M30 42h30M30 53h22M30 64h16" stroke="#514dcf" stroke-width="6" stroke-linecap="round"/>
+<path d="M57 68v17l8-5 8 5V68Z" fill="#e5b759"/>
+<path d="m79 7 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#e5b759"/>
+</svg>
