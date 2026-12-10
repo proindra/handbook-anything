@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Handbook Anything — illustrated PDF handbook cover, contents page and revision mind map" width="100%">
+  <img src="assets/banner-animated-v3.gif" alt="Handbook Anything — animated preview of the actual DBMS handbook cover, contents and revision mind map" width="100%">
 </p>
 
 <h1 align="center">handbook-anything</h1>
@@ -115,12 +115,15 @@ handbook-anything/
 ├── assets/
 │   ├── handbook-icon.svg
 │   ├── banner.webp
+│   ├── banner-animated-v3.gif
 │   └── dbms-cover.webp
 ├── examples/
 │   └── DBMS_Handbook.pdf
 ├── docs/
 │   ├── install.md
 │   ├── index.html
+│   ├── favicon.svg
+│   ├── sitemap.xml
 │   └── handbook-anything.zip
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
