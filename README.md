@@ -144,7 +144,14 @@ This is an instruction-driven skill, not a standalone PDF engine. PDF rendering,
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The skill is self-contained in `SKILL.md`; no scripts or additional templates are required.
+First-time contributors, students, educators, and experienced developers are all welcome. No coding experience is necessary to help with documentation, testing, or feedback.
+
+- Start with a [good first issue](https://github.com/proindra/handbook-anything/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- Comment on the issue before starting so we can coordinate.
+- Read the [contribution guidelines](CONTRIBUTING.md), then fork the repository and open a small pull request.
+- Share ideas, compatibility findings, and sample output through [GitHub Issues](https://github.com/proindra/handbook-anything/issues).
+
+The skill is self-contained in `SKILL.md`; no scripts or additional templates are required. Every thoughtful contribution is appreciated!
 
 ## License
 
