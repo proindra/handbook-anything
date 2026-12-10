@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 — 2026-12-10
+
+- Added source trust and privacy safeguards for indirect prompt injection.
+- Documented user-initiated, version-pinned installation and SHA-256 verification.
+- Rebuilt the installable ZIP; preserved the handbook workflow.
+
+## Previously unreleased
 
 - Retained the full DBMS Handbook as the sole featured sample.
 
